@@ -56,6 +56,6 @@ I'm a passionate and dedicated **Full-Stack Developer** with experience in build
 ---
 
 ## 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/in/ashwaaq-ibraahiim-0bb626328) 
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ashwaq-ibrahiim-0bb626328/) 
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail)](mailto:ashuuMohaz2@gmail.com) 
 [![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat-square&logo=github)](https://github.com/Ashwaaq69)
